@@ -1,0 +1,5 @@
+eazystore-ui/node_modules/
+eazystore-ui/dist/
+eazystore/target/
+*.log
+.env
